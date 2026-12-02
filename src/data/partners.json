@@ -1,93 +1,877 @@
 [
   {
-    "id": "partner-나노바이오시스템",
-    "name": "㈜나노바이오시스템",
+    "id": "partner-asad_rasheed",
+    "name": "Asad Rasheed",
     "type": "industry",
-    "logo": "/images/partners/나노바이오시스템.png",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-bu_yingjie",
+    "name": "Bu Yingjie",
+    "type": "industry",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-bumsu_lee",
+    "name": "Bumsu Lee",
+    "type": "industry",
+    "logo": "/images/partners/placeholder.svg",
     "url": ""
   },
   {
-    "id": "partner-딥카디오",
-    "name": "㈜딥카디오",
+    "id": "partner-cristina_risueño_segovia",
+    "name": "Cristina Risueño Segovia",
     "type": "industry",
-    "logo": "/images/partners/딥카디오.png",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-david_a_weitz",
+    "name": "David A. Weitz",
+    "type": "industry",
+    "logo": "/images/partners/placeholder.svg",
     "url": ""
   },
   {
-    "id": "partner-세라트젠",
-    "name": "㈜세라트젠",
+    "id": "partner-deji_akinwande",
+    "name": "Deji Akinwande",
     "type": "industry",
-    "logo": "/images/partners/세라트젠.png",
+    "logo": "/images/partners/placeholder.svg",
     "url": ""
   },
   {
-    "id": "partner-아크로셀_바이오사이언스",
-    "name": "㈜아크로셀 바이오사이언스",
+    "id": "partner-gilles_guichard",
+    "name": "Gilles Guichard",
     "type": "industry",
-    "logo": "/images/partners/아크로셀_바이오사이언스.png",
+    "logo": "/images/partners/placeholder.svg",
     "url": ""
   },
   {
-    "id": "partner-이지씨테라퓨틱스",
-    "name": "㈜이지씨테라퓨틱스",
+    "id": "partner-homan_kang",
+    "name": "Homan Kang",
     "type": "industry",
-    "logo": "/images/partners/이지씨테라퓨틱스.png",
+    "logo": "/images/partners/placeholder.svg",
     "url": ""
   },
   {
-    "id": "partner-제이오텍",
-    "name": "㈜제이오텍",
+    "id": "partner-hoon_ryu",
+    "name": "Hoon Ryu",
     "type": "industry",
-    "logo": "/images/partners/제이오텍.png",
+    "logo": "/images/partners/placeholder.svg",
     "url": ""
   },
   {
-    "id": "partner-지올_코리아",
-    "name": "㈜지올 코리아",
+    "id": "partner-huan_wang",
+    "name": "Huan Wang",
     "type": "industry",
-    "logo": "/images/partners/지올_코리아.jpg",
+    "logo": "/images/partners/placeholder.svg",
     "url": ""
   },
   {
-    "id": "partner-클라비스_기업부설연구소",
-    "name": "㈜클라비스 기업부설연구소",
+    "id": "partner-huaping_xu",
+    "name": "Huaping Xu",
     "type": "industry",
-    "logo": "/images/partners/클라비스_기업부설연구소.png",
+    "logo": "/images/partners/placeholder.svg",
     "url": ""
   },
   {
-    "id": "partner-티쓰리큐",
-    "name": "㈜티쓰리큐",
+    "id": "partner-huu_lam_phan",
+    "name": "Huu Lam Phan",
     "type": "industry",
-    "logo": "/images/partners/티쓰리큐.jpg",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-hyunjoon_kong",
+    "name": "Hyunjoon Kong",
+    "type": "industry",
+    "logo": "/images/partners/placeholder.svg",
     "url": ""
   },
   {
-    "id": "partner-cj_올리브네트웍스",
-    "name": "CJ 올리브네트웍스",
+    "id": "partner-ihn_sik_seong",
+    "name": "Ihn Sik Seong",
     "type": "industry",
-    "logo": "/images/partners/cj_올리브네트웍스.png",
+    "logo": "/images/partners/placeholder.svg",
     "url": ""
   },
   {
-    "id": "partner-thermofisher_전자현미경_사업부",
-    "name": "ThermoFisher 전자현미경 사업부",
+    "id": "partner-j_paul_robinson",
+    "name": "J. Paul Robinson",
     "type": "industry",
-    "logo": "/images/partners/thermofisher_전자현미경_사업부.png",
+    "logo": "/images/partners/placeholder.svg",
     "url": ""
   },
   {
-    "id": "partner-뉴로핏",
-    "name": "뉴로핏",
+    "id": "partner-jintao_zhu",
+    "name": "Jintao Zhu",
     "type": "industry",
-    "logo": "/images/partners/뉴로핏.jpg",
+    "logo": "/images/partners/placeholder.svg",
     "url": ""
   },
   {
-    "id": "partner-삼성전자_종합기술원",
-    "name": "삼성전자 종합기술원",
+    "id": "partner-ju_seog_lee",
+    "name": "Ju-Seog Lee",
     "type": "industry",
-    "logo": "/images/partners/삼성전자_종합기술원.png",
+    "logo": "/images/partners/placeholder.svg",
     "url": ""
+  },
+  {
+    "id": "partner-keita_tanaka",
+    "name": "Keita Tanaka",
+    "type": "industry",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-kyoung_jae_won",
+    "name": "Kyoung Jae Won",
+    "type": "industry",
+    "logo": "/images/partners/placeholder.svg",
+    "url": ""
+  },
+  {
+    "id": "partner-luu_trung_thien",
+    "name": "Luu Trung Thien",
+    "type": "industry",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "KAIST"
+  },
+  {
+    "id": "partner-manish_chhowalla",
+    "name": "Manish Chhowalla",
+    "type": "industry",
+    "logo": "/images/partners/placeholder.svg",
+    "url": ""
+  },
+  {
+    "id": "partner-minhui_lee",
+    "name": "Minhui Lee",
+    "type": "industry",
+    "logo": "/images/partners/placeholder.svg",
+    "url": ""
+  },
+  {
+    "id": "partner-nathan_c_gianneschi",
+    "name": "Nathan C. Gianneschi",
+    "type": "industry",
+    "logo": "/images/partners/placeholder.svg",
+    "url": ""
+  },
+  {
+    "id": "partner-norihiko_hayazawa",
+    "name": "Norihiko Hayazawa",
+    "type": "industry",
+    "logo": "/images/partners/placeholder.svg",
+    "url": ""
+  },
+  {
+    "id": "partner-ronald_zuckermann",
+    "name": "Ronald Zuckermann",
+    "type": "industry",
+    "logo": "/images/partners/placeholder.svg",
+    "url": ""
+  },
+  {
+    "id": "partner-rui_zhang",
+    "name": "Rui Zhang",
+    "type": "industry",
+    "logo": "/images/partners/placeholder.svg",
+    "url": ""
+  },
+  {
+    "id": "partner-sang_soon_oh",
+    "name": "Sang Soon Oh",
+    "type": "industry",
+    "logo": "/images/partners/placeholder.svg",
+    "url": ""
+  },
+  {
+    "id": "partner-sarmistha_mitra",
+    "name": "Sarmistha Mitra",
+    "type": "industry",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "DGIST"
+  },
+  {
+    "id": "partner-seokhyoung_kim",
+    "name": "Seokhyoung Kim",
+    "type": "industry",
+    "logo": "/images/partners/placeholder.svg",
+    "url": ""
+  },
+  {
+    "id": "partner-shah_syed_ahson",
+    "name": "Shah Syed Ahson",
+    "type": "industry",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-steffen_hage",
+    "name": "Steffen Hage",
+    "type": "industry",
+    "logo": "/images/partners/placeholder.svg",
+    "url": ""
+  },
+  {
+    "id": "partner-thorsten_wohland",
+    "name": "Thorsten Wohland",
+    "type": "industry",
+    "logo": "/images/partners/placeholder.svg",
+    "url": ""
+  },
+  {
+    "id": "partner-tina_ng",
+    "name": "Tina Ng",
+    "type": "industry",
+    "logo": "/images/partners/placeholder.svg",
+    "url": ""
+  },
+  {
+    "id": "partner-ting_chen",
+    "name": "Ting Chen",
+    "type": "industry",
+    "logo": "/images/partners/placeholder.svg",
+    "url": ""
+  },
+  {
+    "id": "partner-tung_chun_lee",
+    "name": "Tung Chun Lee",
+    "type": "industry",
+    "logo": "/images/partners/placeholder.svg",
+    "url": ""
+  },
+  {
+    "id": "partner-tzu_wei_wang",
+    "name": "Tzu-Wei Wang",
+    "type": "industry",
+    "logo": "/images/partners/placeholder.svg",
+    "url": ""
+  },
+  {
+    "id": "partner-uroos_akber",
+    "name": "Uroos Akber",
+    "type": "industry",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "CNUH"
+  },
+  {
+    "id": "partner-won_chan_oh",
+    "name": "Won Chan Oh",
+    "type": "industry",
+    "logo": "/images/partners/placeholder.svg",
+    "url": ""
+  },
+  {
+    "id": "partner-xing_yi_ling",
+    "name": "Xing Yi Ling",
+    "type": "industry",
+    "logo": "/images/partners/placeholder.svg",
+    "url": ""
+  },
+  {
+    "id": "partner-xinyan_tracy_cui",
+    "name": "Xinyan Tracy Cui",
+    "type": "industry",
+    "logo": "/images/partners/placeholder.svg",
+    "url": ""
+  },
+  {
+    "id": "partner-yann_ferrand",
+    "name": "Yann Ferrand",
+    "type": "industry",
+    "logo": "/images/partners/placeholder.svg",
+    "url": ""
+  },
+  {
+    "id": "partner-yu_cheng_chiu",
+    "name": "Yu-Cheng Chiu",
+    "type": "industry",
+    "logo": "/images/partners/placeholder.svg",
+    "url": ""
+  },
+  {
+    "id": "partner-byeong_chae_kim",
+    "name": "Byeong Chae Kim",
+    "type": "김병채",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "CNUH"
+  },
+  {
+    "id": "partner-byuong_hoon_park",
+    "name": "Byuong-Hoon Park",
+    "type": "박병훈",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "T3Q"
+  },
+  {
+    "id": "partner-chaehyeon_ahn",
+    "name": "Chaehyeon Ahn",
+    "type": "안채현",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-chang_hee_cho",
+    "name": "Chang-Hee Cho",
+    "type": "조창희",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "DGIST"
+  },
+  {
+    "id": "partner-chanhyeok_park",
+    "name": "Chanhyeok Park",
+    "type": "박찬혁",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-cheongwon_bae",
+    "name": "Cheongwon Bae",
+    "type": "배정원",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-da_young_lee",
+    "name": "Da-Young Lee",
+    "type": "이다영",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-doeun_kim",
+    "name": "Doeun Kim",
+    "type": "김도은",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-dong_ki_yoon",
+    "name": "Dong Ki Yoon",
+    "type": "윤동기",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "KAIST"
+  },
+  {
+    "id": "partner-duk_jo_kong",
+    "name": "Duk-Jo Kong",
+    "type": "공득조",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-eun_seong_choi",
+    "name": "Eun Seong Choi",
+    "type": "최은성",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "UNIST"
+  },
+  {
+    "id": "partner-eunji_lee",
+    "name": "Eunji Lee",
+    "type": "이은지",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-eunjin_choi",
+    "name": "Eunjin Choi",
+    "type": "최은진",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-gaeun_park",
+    "name": "Gaeun Park",
+    "type": "박가은",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-gyeongseok_yang",
+    "name": "Gyeongseok Yang",
+    "type": "양경석",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "UNIST"
+  },
+  {
+    "id": "partner-gyurin_kim",
+    "name": "Gyurin Kim",
+    "type": "김규린",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-haejin_jeong",
+    "name": "Haejin Jeong",
+    "type": "정해진",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "KIST"
+  },
+  {
+    "id": "partner-hanna_lee",
+    "name": "Hanna Lee",
+    "type": "이한나",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "KIST"
+  },
+  {
+    "id": "partner-haram_nah",
+    "name": "Haram Nah",
+    "type": "나하람",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-haryeong_cho",
+    "name": "Haryeong Cho",
+    "type": "조하령",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "UNIST"
+  },
+  {
+    "id": "partner-huiseong_yun",
+    "name": "Huiseong Yun",
+    "type": "윤희성",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "KAIST"
+  },
+  {
+    "id": "partner-hwandong_jang",
+    "name": "Hwandong Jang",
+    "type": "장환동",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-hyeon_oh_shin",
+    "name": "Hyeon Oh Shin",
+    "type": "신현오",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "UNIST"
+  },
+  {
+    "id": "partner-hyeon_ah_ju",
+    "name": "Hyeon-Ah Ju",
+    "type": "주현아",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "KAIST"
+  },
+  {
+    "id": "partner-hyeon_ho_jeong",
+    "name": "Hyeon-Ho Jeong",
+    "type": "정현호",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-hyeon_jin_shin",
+    "name": "Hyeon-Jin Shin",
+    "type": "신현진",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-hyeonjung_jung",
+    "name": "HyeonJung Jung",
+    "type": "정현정",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-hyeryun_jeong",
+    "name": "Hyeryun Jeong",
+    "type": "정혜련",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-hyun_woo_ko",
+    "name": "Hyun Woo Ko",
+    "type": "고현우",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "KIST"
+  },
+  {
+    "id": "partner-hyunhyub_ko",
+    "name": "Hyunhyub Ko",
+    "type": "고현협",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "UNIST"
+  },
+  {
+    "id": "partner-hyunju_lee",
+    "name": "Hyunju Lee",
+    "type": "이현주",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-hyunseob_lim",
+    "name": "Hyunseob Lim",
+    "type": "임현섭",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-hyunseok_jeong",
+    "name": "Hyunseok Jeong",
+    "type": "정현석",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-hyunsu_ju",
+    "name": "Hyunsu Ju",
+    "type": "주현수",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "KIST"
+  },
+  {
+    "id": "partner-in_hyeok_oh",
+    "name": "In Hyeok Oh",
+    "type": "오인혁",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "KAIST"
+  },
+  {
+    "id": "partner-ingyu_bak",
+    "name": "Ingyu Bak",
+    "type": "박인규",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-ja_hyoung_ryu",
+    "name": "Ja-Hyoung Ryu",
+    "type": "유자형",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "UNIST"
+  },
+  {
+    "id": "partner-jae_young_lee",
+    "name": "Jae Young Lee",
+    "type": "이재영",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-jaehong_kim",
+    "name": "JaeHong Kim",
+    "type": "김재홍",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "KIST"
+  },
+  {
+    "id": "partner-jaehui_park",
+    "name": "Jaehui Park",
+    "type": "박재희",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "KAIST"
+  },
+  {
+    "id": "partner-jaeuk_kim",
+    "name": "Jaeuk Kim",
+    "type": "김재욱",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "KAIST"
+  },
+  {
+    "id": "partner-jeewon_lim",
+    "name": "Jeewon Lim",
+    "type": "임지원",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "KAIST"
+  },
+  {
+    "id": "partner-jeong_eun_park-2",
+    "name": "Jeong Eun Park",
+    "type": "박정은",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-jeong_min_ji",
+    "name": "Jeong Min Ji",
+    "type": "지정민",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-jeong_eun_park",
+    "name": "Jeong-Eun Park",
+    "type": "박정은",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-jeongwoon_kim",
+    "name": "Jeongwoon Kim",
+    "type": "김정운",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-ji_hyeon_lee",
+    "name": "Ji Hyeon Lee",
+    "type": "이지현",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "KIST"
+  },
+  {
+    "id": "partner-ji_joon_song",
+    "name": "Ji-Joon Song",
+    "type": "송지준",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "KAIST"
+  },
+  {
+    "id": "partner-jong_min_yuk",
+    "name": "Jong Min Yuk",
+    "type": "육종민",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "KAIST"
+  },
+  {
+    "id": "partner-jong_chan_lee",
+    "name": "Jong-Chan Lee",
+    "type": "이종찬",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "DGIST"
+  },
+  {
+    "id": "partner-ju_hyung_chae",
+    "name": "Ju Hyung Chae",
+    "type": "채주형",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-juhwan_choi",
+    "name": "Juhwan Choi",
+    "type": "최주환",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-jun_ho_hwang",
+    "name": "Jun Ho Hwang",
+    "type": "황준호",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-jun_young_jeon",
+    "name": "Jun-Young Jeon",
+    "type": "전준영",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-june_woo_kim",
+    "name": "June-Woo Kim",
+    "type": "김준우",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-jung_ah_lim",
+    "name": "Jung Ah Lim",
+    "type": "임정아",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "KIST"
+  },
+  {
+    "id": "partner-jung_moo_heo",
+    "name": "Jung-Moo Heo",
+    "type": "허정무",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "KAIST"
+  },
+  {
+    "id": "partner-junghyun_cho",
+    "name": "Junghyun Cho",
+    "type": "조정현",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "KAIST"
+  },
+  {
+    "id": "partner-mansu_kim",
+    "name": "Mansu Kim",
+    "type": "김만수",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-mi_ryoung_song",
+    "name": "Mi-Ryoung Song",
+    "type": "송미령",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-min_suk_lee",
+    "name": "Min Suk Lee",
+    "type": "이민석",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-minkyung_kim",
+    "name": "MinKyung Kim",
+    "type": "김민경",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-myung_han_yoon",
+    "name": "Myung-Han Yoon",
+    "type": "윤명한",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-myungeun_seo",
+    "name": "Myungeun Seo",
+    "type": "서명은",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "KAIST"
+  },
+  {
+    "id": "partner-sang_hyeon_lee",
+    "name": "Sang-Hyeon Lee",
+    "type": "이상현",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-sehui_chang",
+    "name": "Sehui Chang",
+    "type": "장세희",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "KAIST"
+  },
+  {
+    "id": "partner-sejin_park",
+    "name": "Sejin Park",
+    "type": "박세진",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-seon_woo_lim",
+    "name": "Seon Woo Lim",
+    "type": "임선우",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "DGIST"
+  },
+  {
+    "id": "partner-seongil_im",
+    "name": "Seongil Im",
+    "type": "임성일",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "KIST"
+  },
+  {
+    "id": "partner-seongmin_cheon",
+    "name": "Seongmin Cheon",
+    "type": "천성민",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-shin_hyun_kim",
+    "name": "Shin-Hyun Kim",
+    "type": "김신현",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "KAIST"
+  },
+  {
+    "id": "partner-sunggyu_yoon",
+    "name": "Sunggyu Yoon",
+    "type": "윤성규",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-sungho_shim",
+    "name": "Sungho Shim",
+    "type": "심성호",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-sungho_shin",
+    "name": "Sungho Shin",
+    "type": "신성호",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-sunghwan_jo",
+    "name": "Sunghwan Jo",
+    "type": "조성환",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "DGIST"
+  },
+  {
+    "id": "partner-tae_hyuk_kwon",
+    "name": "Tae-Hyuk Kwon",
+    "type": "권태혁",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "UNIST"
+  },
+  {
+    "id": "partner-ue_hwan_kim",
+    "name": "Ue-Hwan Kim",
+    "type": "김의환",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-yoon_jeong_kim",
+    "name": "Yoon-jeong Kim",
+    "type": "김윤정",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-young_joo_lee",
+    "name": "Young Joo Lee",
+    "type": "이영주",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-young_min_song",
+    "name": "Young Min Song",
+    "type": "송영민",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "KAIST"
+  },
+  {
+    "id": "partner-young_kyoung_ryu",
+    "name": "Young-Kyoung Ryu",
+    "type": "유영경",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "CNUH"
+  },
+  {
+    "id": "partner-yugyung_jung",
+    "name": "Yugyung Jung",
+    "type": "정유경",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
+  },
+  {
+    "id": "partner-zee_yong_park",
+    "name": "Zee Yong Park",
+    "type": "박지용",
+    "logo": "/images/partners/placeholder.svg",
+    "url": "GIST"
   }
 ]
