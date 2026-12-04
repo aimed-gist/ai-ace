@@ -2527,6 +2527,28 @@
     "abstract": ""
   },
   {
+    "id": "publication-10-1109-jbhi-2025-3643854",
+    "title": "TUNA: A Target-Aware Unified Network for Protein-Ligand Binding Affinity Prediction via Multi-Modal Feature Integration",
+    "authors": [
+      "Yoon",
+      "J.",
+      "Kim",
+      "Y.",
+      "Lee",
+      "H."
+    ],
+    "journal": "IEEE Journal of Biomedical and Health Informatics",
+    "year": 2026,
+    "doi": "10.1109/JBHI.2025.3643854",
+    "type": "publication",
+    "pi": "",
+    "division": "",
+    "featured": false,
+    "note": "",
+    "image": "/images/papers/10-1109-jbhi-2025-3643854.jpg",
+    "abstract": ""
+  },
+  {
     "id": "publication-10-1002-nap2-70062",
     "title": "Tunable Photonic Applications Based on Electrochemical Mechanisms",
     "authors": [
@@ -3731,28 +3753,6 @@
     "featured": false,
     "note": "",
     "image": "/images/papers/10-1039-d5mh01905b.png",
-    "abstract": ""
-  },
-  {
-    "id": "publication-10-1109-jbhi-2025-3643854",
-    "title": "TUNA: A Target-Aware Unified Network for Protein-Ligand Binding Affinity Prediction via Multi-Modal Feature Integration",
-    "authors": [
-      "Yoon",
-      "J.",
-      "Kim",
-      "Y.",
-      "Lee",
-      "H."
-    ],
-    "journal": "IEEE Journal of Biomedical and Health Informatics",
-    "year": 2025,
-    "doi": "10.1109/JBHI.2025.3643854",
-    "type": "publication",
-    "pi": "",
-    "division": "",
-    "featured": false,
-    "note": "",
-    "image": "/images/papers/10-1109-jbhi-2025-3643854.jpg",
     "abstract": ""
   },
   {
