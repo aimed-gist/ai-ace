@@ -476,6 +476,19 @@
     "bio": ""
   },
   {
+    "id": "global_mentor-daniel_khaykelson",
+    "name": "",
+    "nameEn": "Daniel Khaykelson",
+    "role": "global_mentor",
+    "title": "Weizmann Institute of Science",
+    "affiliation": "",
+    "image": "/images/members/daniel_khaykelson.jpg",
+    "email": "",
+    "website": "https://www.khaykelson.com/contact",
+    "research": [],
+    "bio": ""
+  },
+  {
     "id": "global_mentor-deji_akinwande",
     "name": "",
     "nameEn": "Deji Akinwande",
@@ -636,11 +649,11 @@
     "name": "",
     "nameEn": "Masanori Matsuzaki",
     "role": "global_mentor",
-    "title": "RIKEN, Japan (Biophotocis)",
+    "title": "The University of Tokyo, Japan (Physiology)",
     "affiliation": "",
     "image": "/images/members/masanori_matsuzaki.jpg",
     "email": "",
-    "website": "https://cbs.riken.jp/en/faculty/bfd/",
+    "website": "https://plaza.umin.ac.jp/~Matsuzaki-Lab/en/research.html",
     "research": [],
     "bio": ""
   },
