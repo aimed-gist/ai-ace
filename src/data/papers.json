@@ -150,6 +150,30 @@
     "abstract": ""
   },
   {
+    "id": "publication-10-2196-99664",
+    "title": "Automatic Speech Recognition Error Patterns for Differentiating Clinically Diagnosed Dementia, Parkinson Disease, and Healthy Aging: Cross-Sectional Association Study",
+    "authors": [
+      "Kim",
+      "J.",
+      "Yoon",
+      "S.",
+      "Lee",
+      "H.",
+      "Kang",
+      "D."
+    ],
+    "journal": "JMIR Aging",
+    "year": 2026,
+    "doi": "10.2196/99664",
+    "type": "publication",
+    "pi": "",
+    "division": "",
+    "featured": false,
+    "note": "",
+    "image": "/images/papers/10-2196-99664.png",
+    "abstract": ""
+  },
+  {
     "id": "publication-10-3390-ijms27073048",
     "title": "Bacopa monnieri Promotes Neuronal Development by Regulating the Neurotrophin Signaling Pathway",
     "authors": [
@@ -675,6 +699,36 @@
     "abstract": ""
   },
   {
+    "id": "publication-10-1002-lpor-72260",
+    "title": "Electrical Translation of a Chromatic Trajectory Enables Subpixel‐Free Color Generation",
+    "authors": [
+      "Ma",
+      "J.",
+      "Yun",
+      "H. S.",
+      "Kim",
+      "B.",
+      "Kim",
+      "J.",
+      "Wang",
+      "L.",
+      "Heo",
+      "J.",
+      "Yoon",
+      "D. K."
+    ],
+    "journal": "Laser &amp; Photonics Reviews",
+    "year": 2026,
+    "doi": "10.1002/lpor.72260",
+    "type": "publication",
+    "pi": "",
+    "division": "",
+    "featured": false,
+    "note": "",
+    "image": "/images/papers/10-1002-lpor-72260.png",
+    "abstract": ""
+  },
+  {
     "id": "publication-10-1002-adsr-202500138",
     "title": "Emerging Trends in Nanophotonic Systems for Sustainable and Resilient Societies",
     "authors": [
@@ -937,6 +991,26 @@
     "abstract": ""
   },
   {
+    "id": "patent-10-2026-0227608",
+    "title": "G3LEA 유래 항동결펩타이드의 컴퓨터 기반 설계방법 및이를 통해 선별된 펩타이드",
+    "authors": [
+      "이은지",
+      "최은진",
+      "김리서",
+      "부잉지"
+    ],
+    "journal": "KR 10-2026-0227608 (출원)",
+    "year": 2026,
+    "doi": "10-2026-0227608",
+    "type": "patent",
+    "pi": "이은지",
+    "division": "",
+    "featured": false,
+    "note": "",
+    "image": "",
+    "abstract": ""
+  },
+  {
     "id": "publication-10-65457-cmjbm-2026-0009",
     "title": "Genistein as a potential hormetic regulator of proteostasis in neurodegeneration and aging",
     "authors": [
@@ -1028,6 +1102,34 @@
     "featured": false,
     "note": "",
     "image": "/images/papers/10-1093-bib-bbag033.png",
+    "abstract": ""
+  },
+  {
+    "id": "publication-10-1002-adma-75913",
+    "title": "Hierarchical Chiral Spindle Microbeads for Full‐Color Circularly Polarized Luminescence",
+    "authors": [
+      "Lee",
+      "G.",
+      "Kim",
+      "G. H.",
+      "Han",
+      "J. Y.",
+      "Shin",
+      "J.",
+      "Heo",
+      "J.",
+      "Yoon",
+      "D. K."
+    ],
+    "journal": "Advanced Materials",
+    "year": 2026,
+    "doi": "10.1002/adma.75913",
+    "type": "publication",
+    "pi": "",
+    "division": "",
+    "featured": false,
+    "note": "",
+    "image": "/images/papers/10-1002-adma-75913.png",
     "abstract": ""
   },
   {
@@ -1623,6 +1725,29 @@
     "abstract": ""
   },
   {
+    "id": "patent-10-2026-0215670",
+    "title": "NAGK와 eEF1A1의 상호작용을 저해하는 신규 펩타이드",
+    "authors": [
+      "이종찬",
+      "Sarmistha Mitra",
+      "이병훈",
+      "다시 라주",
+      "이성배",
+      "김만수",
+      "문일수"
+    ],
+    "journal": "KR 10-2026-0215670 (출원)",
+    "year": 2026,
+    "doi": "10-2026-0215670",
+    "type": "patent",
+    "pi": "이종찬",
+    "division": "",
+    "featured": false,
+    "note": "",
+    "image": "",
+    "abstract": ""
+  },
+  {
     "id": "publication-10-1007-s13233-026-00565-0",
     "title": "Nanoassemblies of hyaluronic acid-tannic acid conjugates and their release kinetics",
     "authors": [
@@ -1918,6 +2043,48 @@
     "featured": false,
     "note": "",
     "image": "/images/papers/10-1002-adma-202516522.png",
+    "abstract": ""
+  },
+  {
+    "id": "patent-10-2026-0229312",
+    "title": "pH반응형 양친매성 펩타이드 자기조립체 및 동위원소표지를 이용한 구조전환 분석 방법",
+    "authors": [
+      "이은지",
+      "박가은",
+      "김규린",
+      "김인혜"
+    ],
+    "journal": "KR 10-2026-0229312 (출원)",
+    "year": 2026,
+    "doi": "10-2026-0229312",
+    "type": "patent",
+    "pi": "이은지",
+    "division": "",
+    "featured": false,
+    "note": "",
+    "image": "",
+    "abstract": ""
+  },
+  {
+    "id": "publication-10-1111-tpj-70855",
+    "title": "Plant\n                    <scp>NLRs</scp>\n                    are getting into higher‐order architectures",
+    "authors": [
+      "Kim",
+      "N.",
+      "Chae",
+      "E.",
+      "Song",
+      "J."
+    ],
+    "journal": "The Plant Journal",
+    "year": 2026,
+    "doi": "10.1111/tpj.70855",
+    "type": "publication",
+    "pi": "",
+    "division": "",
+    "featured": false,
+    "note": "",
+    "image": "/images/papers/10-1111-tpj-70855.png",
     "abstract": ""
   },
   {
@@ -2471,6 +2638,26 @@
     "abstract": ""
   },
   {
+    "id": "publication-10-1021-acs-biochem-6c00070",
+    "title": "The Journey of Histones: Molecular Mechanisms of the Histone Chaperoning Cascade",
+    "authors": [
+      "Cho",
+      "C.",
+      "Song",
+      "J."
+    ],
+    "journal": "Biochemistry",
+    "year": 2026,
+    "doi": "10.1021/acs.biochem.6c00070",
+    "type": "publication",
+    "pi": "",
+    "division": "",
+    "featured": false,
+    "note": "",
+    "image": "/images/papers/10-1021-acs-biochem-6c00070.png",
+    "abstract": ""
+  },
+  {
     "id": "publication-10-1002-sstr-70636",
     "title": "Thermal Transport Engineering in an Adaptive Latent‍‐‍Radiative Hydrogel Thermostat",
     "authors": [
@@ -2524,6 +2711,42 @@
     "featured": false,
     "note": "",
     "image": "/images/papers/10-1021-acsapm-6c01197.png",
+    "abstract": ""
+  },
+  {
+    "id": "publication-10-1021-acsapm-6c03911",
+    "title": "Trifunctional Disulfide-Cross-Linked\nPolyurethane\nNetworks: Balancing Mechanical Robustness and Dynamic Exchange for\nFunctional Thermoacoustic Restoration",
+    "authors": [
+      "Hong",
+      "S.",
+      "Kwak",
+      "M. S.",
+      "Heo",
+      "N. J.",
+      "Park",
+      "H.",
+      "Choi",
+      "Y.",
+      "Ok",
+      "H. W.",
+      "Sim",
+      "K.",
+      "Kim",
+      "J. C.",
+      "Ko",
+      "H.",
+      "Ryu",
+      "J."
+    ],
+    "journal": "ACS Applied Polymer Materials",
+    "year": 2026,
+    "doi": "10.1021/acsapm.6c03911",
+    "type": "publication",
+    "pi": "",
+    "division": "",
+    "featured": false,
+    "note": "",
+    "image": "/images/papers/10-1021-acsapm-6c03911.png",
     "abstract": ""
   },
   {
@@ -2635,6 +2858,24 @@
     "abstract": ""
   },
   {
+    "id": "patent-10-2026-0198652",
+    "title": "가역적 구조색 표시소자 및 이의 제조방법",
+    "authors": [
+      "김신현",
+      "노혜진"
+    ],
+    "journal": "KR 10-2026-0198652 (출원)",
+    "year": 2026,
+    "doi": "10-2026-0198652",
+    "type": "patent",
+    "pi": "김신현",
+    "division": "",
+    "featured": false,
+    "note": "",
+    "image": "",
+    "abstract": ""
+  },
+  {
     "id": "patent-10-2026-0223842",
     "title": "골지체 응축을 지표로 하는 PRKCE 유전자 변이의 병원성 판별 및 PRKCE 관련 질환의 진단을 위한 정보 제공 방법",
     "authors": [
@@ -2648,6 +2889,23 @@
     "doi": "10-2026-0223842",
     "type": "patent",
     "pi": "송미령",
+    "division": "",
+    "featured": false,
+    "note": "",
+    "image": "",
+    "abstract": ""
+  },
+  {
+    "id": "patent-10-2026-0140555",
+    "title": "광안정성과 확산 제한성을 갖는 초분자 이황화 올리고머 공동조립체를 이용한 미토파지 FRET 이미징",
+    "authors": [
+      "유자형 김도현 HASAN MD SAJID"
+    ],
+    "journal": "KR 10-2026-0140555 (출원)",
+    "year": 2026,
+    "doi": "10-2026-0140555",
+    "type": "patent",
+    "pi": "유자형",
     "division": "",
     "featured": false,
     "note": "",
@@ -2693,16 +2951,17 @@
     "abstract": ""
   },
   {
-    "id": "patent-10-2026-0004683",
-    "title": "노화된 망막세포 표적용 나노입자 및 이를 포함하는 황반변성의 예방 또는 치료용 약학적조성물",
+    "id": "patent-10-2026-0198729",
+    "title": "구조색 표시소자 및 이를 이용한 구조색 보안 시스템",
     "authors": [
-      "유자형 정혜원 채재병 이세민 이효경 양경석 오준용"
+      "김신현",
+      "이지우"
     ],
-    "journal": "KR 10-2026-0004683 (출원)",
+    "journal": "KR 10-2026-0198729 (출원)",
     "year": 2026,
-    "doi": "10-2026-0004683",
+    "doi": "10-2026-0198729",
     "type": "patent",
-    "pi": "유자형",
+    "pi": "김신현",
     "division": "",
     "featured": false,
     "note": "",
@@ -2710,19 +2969,16 @@
     "abstract": ""
   },
   {
-    "id": "patent-10-2026-0058391",
-    "title": "농도 의존적으로 제어가능한 자기-조립형 네트워크를 형성하는 화합물 및 상기 화합물을 포함하는 항-동결용 조성물",
+    "id": "patent-pct-kr2026-002870",
+    "title": "노화된 망막세포 표적용 나노입자 및 이를 포함하는 황반변성의 예방 또는 치료용 약학적조성물",
     "authors": [
-      "이은지",
-      "부잉지",
-      "황준호",
-      "김인혜"
+      "유자형 정혜원 채재병 이세민 이효경 양경석 오준용"
     ],
-    "journal": "KR 10-2026-0058391 (출원)",
+    "journal": "KR PCT/KR2026/002870 (출원)",
     "year": 2026,
-    "doi": "10-2026-0058391",
+    "doi": "PCT/KR2026/002870",
     "type": "patent",
-    "pi": "이은지",
+    "pi": "유자형",
     "division": "",
     "featured": false,
     "note": "",
@@ -2758,6 +3014,103 @@
     "doi": "10-2026-0131578",
     "type": "patent",
     "pi": "이종찬",
+    "division": "",
+    "featured": false,
+    "note": "",
+    "image": "",
+    "abstract": ""
+  },
+  {
+    "id": "patent-33",
+    "title": "비키랄 페로브스카이트 양자점의 공조립을 통한 키랄 증폭 나선형 고분자 나노하이브리드 및 이의 제조방법",
+    "authors": [
+      "이은지",
+      "지정민",
+      "민주홍",
+      "장환동",
+      "윤준연"
+    ],
+    "journal": "",
+    "year": 2026,
+    "doi": "",
+    "type": "patent",
+    "pi": "이은지",
+    "division": "",
+    "featured": false,
+    "note": "",
+    "image": "",
+    "abstract": ""
+  },
+  {
+    "id": "patent-10-2026-0204620",
+    "title": "생물군 특이적 정보를 이용한 단백질 무질서 영역의 진화적 특성 분석 방법 및 장치",
+    "authors": [
+      "이종찬",
+      "임선우",
+      "김만수"
+    ],
+    "journal": "KR 10-2026-0204620 (출원)",
+    "year": 2026,
+    "doi": "10-2026-0204620",
+    "type": "patent",
+    "pi": "이종찬",
+    "division": "",
+    "featured": false,
+    "note": "",
+    "image": "",
+    "abstract": ""
+  },
+  {
+    "id": "patent-2026-0204620",
+    "title": "생물군 특이적 정보를 이용한 단백질 무질서 영역의 진화적 특성 분석 방법 및 장치",
+    "authors": [
+      "이종찬",
+      "임선우",
+      "김만수"
+    ],
+    "journal": "KR 2026-0204620 (출원)",
+    "year": 2026,
+    "doi": "2026-0204620",
+    "type": "patent",
+    "pi": "김만수",
+    "division": "",
+    "featured": false,
+    "note": "",
+    "image": "",
+    "abstract": ""
+  },
+  {
+    "id": "patent-10-2026-0204618",
+    "title": "서열 정보를 이용한 단백질의 진화적 특성 분석 방법 및 장치",
+    "authors": [
+      "이종찬",
+      "임선우",
+      "김만수"
+    ],
+    "journal": "KR 10-2026-0204618 (출원)",
+    "year": 2026,
+    "doi": "10-2026-0204618",
+    "type": "patent",
+    "pi": "이종찬",
+    "division": "",
+    "featured": false,
+    "note": "",
+    "image": "",
+    "abstract": ""
+  },
+  {
+    "id": "patent-2026-0204618",
+    "title": "서열 정보를 이용한 단백질의 진화적 특성 분석 방법 및 장치",
+    "authors": [
+      "이종찬",
+      "임선우",
+      "김만수"
+    ],
+    "journal": "KR 2026-0204618 (출원)",
+    "year": 2026,
+    "doi": "2026-0204618",
+    "type": "patent",
+    "pi": "김만수",
     "division": "",
     "featured": false,
     "note": "",
@@ -2844,17 +3197,54 @@
     "abstract": ""
   },
   {
-    "id": "patent-10-2026-0157119",
-    "title": "이중 네트워크 구조의 하이드로겔 쉘과 오일 코어를 갖는 마이크로캡슐 및 그 제조 방법",
+    "id": "patent-10-2026-0204619",
+    "title": "아미노산 배열의 통계적 특성을 이용한 단백질 서열 분석 방법 및 장치",
     "authors": [
-      "김신현",
-      "오윤진"
+      "이종찬",
+      "임선우",
+      "김만수"
     ],
-    "journal": "KR 10-2026-0157119 (출원)",
+    "journal": "KR 10-2026-0204619 (출원)",
     "year": 2026,
-    "doi": "10-2026-0157119",
+    "doi": "10-2026-0204619",
     "type": "patent",
-    "pi": "김신현",
+    "pi": "이종찬",
+    "division": "",
+    "featured": false,
+    "note": "",
+    "image": "",
+    "abstract": ""
+  },
+  {
+    "id": "patent-2026-0204619",
+    "title": "아미노산 배열의 통계적 특성을 이용한 단백질 서열 분석 방법 및 장치",
+    "authors": [
+      "이종찬",
+      "임선우",
+      "김만수"
+    ],
+    "journal": "KR 2026-0204619 (출원)",
+    "year": 2026,
+    "doi": "2026-0204619",
+    "type": "patent",
+    "pi": "김만수",
+    "division": "",
+    "featured": false,
+    "note": "",
+    "image": "",
+    "abstract": ""
+  },
+  {
+    "id": "patent-10-2026-0140682",
+    "title": "자가포식 증강을 통한 표적 분해 가능한 세포 투과성 자가포식소 결합형 초분자 펩타이드 자기조립체",
+    "authors": [
+      "유자형 김도현 이재모"
+    ],
+    "journal": "KR 10-2026-0140682 (출원)",
+    "year": 2026,
+    "doi": "10-2026-0140682",
+    "type": "patent",
+    "pi": "유자형",
     "division": "",
     "featured": false,
     "note": "",
@@ -2882,19 +3272,17 @@
     "abstract": ""
   },
   {
-    "id": "patent-2026-0054558",
-    "title": "젤라틴-알지네이트 접합체를 포함하는 2가 양이온 가교형 바이오잉크 조성물 및 이의 조직공학적 응용",
+    "id": "patent-10-2025-0141708",
+    "title": "초분지성 글리세롤로 표면이 개질된 약물 전달용 나노입자 및 이를 포함하는 암의 예방 또는 치료용 약학적 조성물",
     "authors": [
-      "이재영",
-      "김정현",
-      "김가은",
-      "이민석"
+      "유자형",
+      "양경석"
     ],
-    "journal": "KR 2026-0054558 (출원)",
+    "journal": "KR 10-2025-0141708 (출원)",
     "year": 2026,
-    "doi": "2026-0054558",
+    "doi": "10-2025-0141708",
     "type": "patent",
-    "pi": "이재영",
+    "pi": "유자형",
     "division": "",
     "featured": false,
     "note": "",
@@ -2914,6 +3302,24 @@
     "doi": "10-2026-0020840",
     "type": "patent",
     "pi": "권태혁",
+    "division": "",
+    "featured": false,
+    "note": "",
+    "image": "",
+    "abstract": ""
+  },
+  {
+    "id": "patent-2026-0242076",
+    "title": "콜로이드 클러스터 격자 SERS 기판 제조 및 넓은 영역 측정 기술",
+    "authors": [
+      "박정은",
+      "배정원"
+    ],
+    "journal": "KR 2026-0242076 (출원)",
+    "year": 2026,
+    "doi": "2026-0242076",
+    "type": "patent",
+    "pi": "박정은",
     "division": "",
     "featured": false,
     "note": "",
@@ -3756,19 +4162,19 @@
     "abstract": ""
   },
   {
-    "id": "patent-10-2025-0182880",
-    "title": "박테리아 회수용 미세유체 장치",
+    "id": "patent-10-2026-0058391",
+    "title": "농도 의존적으로 제어가능한 자기-조립형 네트워크를 형성하는 화합물 및 상기 화합물을 포함하는 항-동결용 조성물",
     "authors": [
-      "양성",
-      "이예성",
-      "김호영",
-      "이세웅"
+      "이은지",
+      "부잉지",
+      "황준호",
+      "김인혜"
     ],
-    "journal": "KR 10-2025-0182880 (출원)",
+    "journal": "KR 10-2026-0058391 (출원)",
     "year": 2025,
-    "doi": "10-2025-0182880",
+    "doi": "10-2026-0058391",
     "type": "patent",
-    "pi": "양성",
+    "pi": "이은지",
     "division": "",
     "featured": false,
     "note": "",
@@ -3776,17 +4182,17 @@
     "abstract": ""
   },
   {
-    "id": "patent-10-2025-0182792",
-    "title": "접힘 패턴을 이용한 종이 기반 유체 믹서",
+    "id": "patent-10-2026-0157119",
+    "title": "이중 네트워크 구조의 하이드로겔 쉘과 오일 코어를 갖는 마이크로캡슐 및 그 제조 방법",
     "authors": [
-      "양성",
-      "정유경"
+      "김신현",
+      "오윤진"
     ],
-    "journal": "KR 10-2025-0182792 (출원)",
+    "journal": "KR 10-2026-0157119 (출원)",
     "year": 2025,
-    "doi": "10-2025-0182792",
+    "doi": "10-2026-0157119",
     "type": "patent",
-    "pi": "양성",
+    "pi": "김신현",
     "division": "",
     "featured": false,
     "note": "",
@@ -3794,17 +4200,42 @@
     "abstract": ""
   },
   {
-    "id": "patent-10-2025-0141708",
-    "title": "초분지성 글리세롤로 표면이 개질된 약물 전달용 나노입자 및 이를 포함하는 암의 예방 또는 치료용 약학적 조성물",
+    "id": "patent-2026-0054558",
+    "title": "젤라틴-알지네이트 접합체를 포함하는 2가 양이온 가교형 바이오잉크 조성물 및 이의 조직공학적 응용",
     "authors": [
-      "유자형",
-      "양경석"
+      "이재영",
+      "김정현",
+      "김가은",
+      "이민석"
     ],
-    "journal": "KR 10-2025-0141708 (출원)",
+    "journal": "KR 2026-0054558 (출원)",
     "year": 2025,
-    "doi": "10-2025-0141708",
+    "doi": "2026-0054558",
     "type": "patent",
-    "pi": "유자형",
+    "pi": "이재영",
+    "division": "",
+    "featured": false,
+    "note": "",
+    "image": "",
+    "abstract": ""
+  },
+  {
+    "id": "patent-10-2026-0215670",
+    "title": "NAGK와 eEF1A1의 상호작용을 저해하는 신규 펩타이드",
+    "authors": [
+      "이종찬",
+      "Sarmistha Mitra",
+      "이병훈",
+      "다시 라주",
+      "이성배",
+      "김만수",
+      "문일수"
+    ],
+    "journal": "KR 10-2026-0215670 (출원)",
+    "year": 206,
+    "doi": "10-2026-0215670",
+    "type": "patent",
+    "pi": "김만수",
     "division": "",
     "featured": false,
     "note": "",
