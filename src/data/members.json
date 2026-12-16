@@ -1235,36 +1235,6 @@
     "bio": ""
   },
   {
-    "id": "fellow-seon_woo_lim",
-    "name": "임선우",
-    "nameEn": "Seon Woo Lim",
-    "role": "fellow",
-    "title": "InnoCORE fellow",
-    "affiliation": "DGIST",
-    "image": "/images/members/seon_woo_lim.jpg",
-    "email": "",
-    "website": "",
-    "research": [
-      "Artificial Peptide"
-    ],
-    "bio": ""
-  },
-  {
-    "id": "fellow-sehui_chang",
-    "name": "장세희",
-    "nameEn": "Sehui Chang",
-    "role": "fellow",
-    "title": "InnoCORE fellow",
-    "affiliation": "KAIST",
-    "image": "/images/members/sehui_chang.jpg",
-    "email": "",
-    "website": "",
-    "research": [
-      "Emerging devices"
-    ],
-    "bio": ""
-  },
-  {
     "id": "fellow-hwandong_jang",
     "name": "장환동",
     "nameEn": "Hwandong Jang",
@@ -1370,21 +1340,6 @@
     "bio": ""
   },
   {
-    "id": "fellow-hyeonah_ju",
-    "name": "주현아",
-    "nameEn": "Hyeon-Ah Ju",
-    "role": "fellow",
-    "title": "InnoCORE fellow",
-    "affiliation": "KAIST",
-    "image": "/images/members/hyeonah_ju.jpg",
-    "email": "",
-    "website": "",
-    "research": [
-      "Artificial Peptide"
-    ],
-    "bio": ""
-  },
-  {
     "id": "fellow-jeong_min_ji",
     "name": "지정민",
     "nameEn": "Jeong Min Ji",
@@ -1486,21 +1441,6 @@
     "website": "",
     "research": [
       "Collective Intelligence"
-    ],
-    "bio": ""
-  },
-  {
-    "id": "fellow-keita_tanaka",
-    "name": "",
-    "nameEn": "Keita Tanaka",
-    "role": "fellow",
-    "title": "InnoCORE fellow",
-    "affiliation": "GIST",
-    "image": "/images/members/keita_tanaka.png",
-    "email": "",
-    "website": "",
-    "research": [
-      "Emerging devices"
     ],
     "bio": ""
   },
@@ -1685,6 +1625,21 @@
     "bio": ""
   },
   {
+    "id": "alumni-seon_woo_lim",
+    "name": "임선우",
+    "nameEn": "Seon Woo Lim",
+    "role": "alumni",
+    "title": "삼성전기 Staff Engineer",
+    "affiliation": "DGIST",
+    "image": "/images/members/seon_woo_lim.jpg",
+    "email": "",
+    "website": "",
+    "research": [
+      "Artificial Peptide"
+    ],
+    "bio": ""
+  },
+  {
     "id": "alumni-seongil_im",
     "name": "임성일",
     "nameEn": "Seongil Im",
@@ -1711,6 +1666,21 @@
     "website": "",
     "research": [
       "Artificial Peptide"
+    ],
+    "bio": ""
+  },
+  {
+    "id": "alumni-sehui_chang",
+    "name": "장세희",
+    "nameEn": "Sehui Chang",
+    "role": "alumni",
+    "title": "",
+    "affiliation": "KAIST",
+    "image": "/images/members/sehui_chang.jpg",
+    "email": "",
+    "website": "",
+    "research": [
+      "Emerging devices"
     ],
     "bio": ""
   },
@@ -1756,6 +1726,21 @@
     "website": "",
     "research": [
       "Collective Intelligence"
+    ],
+    "bio": ""
+  },
+  {
+    "id": "alumni-hyeonah_ju",
+    "name": "주현아",
+    "nameEn": "Hyeon-Ah Ju",
+    "role": "alumni",
+    "title": "에코프로비엠",
+    "affiliation": "KAIST",
+    "image": "/images/members/hyeonah_ju.jpg",
+    "email": "",
+    "website": "",
+    "research": [
+      "Artificial Peptide"
     ],
     "bio": ""
   },
@@ -1831,6 +1816,21 @@
     "website": "",
     "research": [
       "Collective Intelligence"
+    ],
+    "bio": ""
+  },
+  {
+    "id": "alumni-keita_tanaka",
+    "name": "",
+    "nameEn": "Keita Tanaka",
+    "role": "alumni",
+    "title": "IBS 연구위원",
+    "affiliation": "GIST",
+    "image": "/images/members/keita_tanaka.png",
+    "email": "",
+    "website": "",
+    "research": [
+      "Emerging devices"
     ],
     "bio": ""
   }
