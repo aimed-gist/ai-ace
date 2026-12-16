@@ -1,5 +1,14 @@
 [
   {
+    "id": "media-a_shared_signal_for_humans_and_robots_flexible_display_uses_",
+    "category": "media",
+    "title": "A shared signal for humans and robots: Flexible display uses both color and near-infrared to communicate",
+    "date": "2026-11-16",
+    "summary": "Tech Xplore",
+    "link": "https://techxplore.com/news/2026-11-humans-robots-flexible-display-infrared.html",
+    "image": "/images/media/a_shared_signal_for_humans_and_robots_flexible_display_uses_.png"
+  },
+  {
     "id": "media-gist_빛_회전_방향만으로_유기_소재_구조_제어정보_기록판독_기술_개발",
     "category": "media",
     "title": "GIST, 빛 회전 방향만으로 유기 소재 구조 제어…정보 기록·판독 기술 개발",
@@ -43,6 +52,15 @@
     "summary": "GIST",
     "link": "https://www.gist.ac.kr/kr/html/sub07/070104.html?mode=V&no=224200",
     "image": "/images/media/빛과_ai로_육류_신선도_판별_gist_이영주_박사후연구원_세계식육과학기술학회_젊은_과학자상_수상.png"
+  },
+  {
+    "id": "media-눈에는_같은_색_확대하면_다른_지문gist_kaist_빛의_지문_담은_나노_광보안소자_개발",
+    "category": "media",
+    "title": "“눈에는 같은 색, 확대하면 다른 지문”…GIST-KAIST, '빛의 지문' 담은 나노 광보안소자 개발",
+    "date": "2026-10-08",
+    "summary": "전자신문",
+    "link": "https://www.etnews.com/20261008000031",
+    "image": "/images/media/눈에는_같은_색_확대하면_다른_지문gist_kaist_빛의_지문_담은_나노_광보안소자_개발.jpg"
   },
   {
     "id": "colab-iupac_psk50_dream_및_wires_세션",
