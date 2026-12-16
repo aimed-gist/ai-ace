@@ -372,6 +372,30 @@
     "abstract": ""
   },
   {
+    "id": "publication-10-1021-acsmacrolett-6c00477",
+    "title": "Composition\nDistribution-Dependent Miscibility of\nAmphiphilic Random Copolymer Mixtures in Water",
+    "authors": [
+      "Yoo",
+      "J.",
+      "Kono",
+      "H.",
+      "Terashima",
+      "T.",
+      "Seo",
+      "M."
+    ],
+    "journal": "ACS Macro Letters",
+    "year": 2026,
+    "doi": "10.1021/acsmacrolett.6c00477",
+    "type": "publication",
+    "pi": "",
+    "division": "",
+    "featured": false,
+    "note": "",
+    "image": "/images/papers/10-1021-acsmacrolett-6c00477.png",
+    "abstract": ""
+  },
+  {
     "id": "publication-10-1038-s41528-026-00591-z",
     "title": "Conductive fiber-based free-standing grid electrodes for user-friendly facial muscle movement detection",
     "authors": [
@@ -1303,6 +1327,36 @@
     "abstract": ""
   },
   {
+    "id": "publication-10-1186-s12951-026-05200-9",
+    "title": "Interplay of stiffness and conductivity in modulating host immune reactions to conductive hydrogels",
+    "authors": [
+      "Lee",
+      "S.",
+      "Park",
+      "S.",
+      "Lee",
+      "S.",
+      "Kim",
+      "J.",
+      "Noh",
+      "M.",
+      "Park",
+      "J.",
+      "Lee",
+      "J. Y."
+    ],
+    "journal": "Journal of Nanobiotechnology",
+    "year": 2026,
+    "doi": "10.1186/s12951-026-05200-9",
+    "type": "publication",
+    "pi": "",
+    "division": "",
+    "featured": false,
+    "note": "",
+    "image": "/images/papers/10-1186-s12951-026-05200-9.png",
+    "abstract": ""
+  },
+  {
     "id": "publication-10-1002-sstr-70523",
     "title": "Iontronic Fringing‐Field Proximity Sensors via Edge‐Rich Stretchable Electrodes for High‐Sensitivity Noncontact Detection",
     "authors": [
@@ -1652,6 +1706,40 @@
     "featured": false,
     "note": "",
     "image": "/images/papers/10-1016-j-cej-2025-171902.png",
+    "abstract": ""
+  },
+  {
+    "id": "publication-10-1002-adfm-79615",
+    "title": "Molecular Tuning of Hole‐Selective Interfaces via Phosphonic Acid‐Functionalized Conjugated Polymers for Infrared Photodetectors",
+    "authors": [
+      "Lee",
+      "J. H.",
+      "Kim",
+      "B.",
+      "Shim",
+      "E. S.",
+      "Byun",
+      "J. C.",
+      "Seo",
+      "S. B.",
+      "Ahn",
+      "H.",
+      "Bae",
+      "S.",
+      "Baek",
+      "S.",
+      "Jo",
+      "J. W."
+    ],
+    "journal": "Advanced Functional Materials",
+    "year": 2026,
+    "doi": "10.1002/adfm.79615",
+    "type": "publication",
+    "pi": "",
+    "division": "",
+    "featured": false,
+    "note": "",
+    "image": "/images/papers/10-1002-adfm-79615.png",
     "abstract": ""
   },
   {
@@ -2245,6 +2333,40 @@
     "abstract": ""
   },
   {
+    "id": "publication-10-1038-s41467-026-79905-8",
+    "title": "Rational design of photoredox-switchable chalcogen bonding for high-contrast solar windows",
+    "authors": [
+      "Lim",
+      "S.",
+      "Yoon",
+      "S. Y.",
+      "Roh",
+      "D.",
+      "Kim",
+      "S.",
+      "Kwon",
+      "J.",
+      "Yoon",
+      "G.",
+      "Kim",
+      "W.",
+      "Shin",
+      "H.",
+      "Kwon",
+      "T."
+    ],
+    "journal": "Nature Communications",
+    "year": 2026,
+    "doi": "10.1038/s41467-026-79905-8",
+    "type": "publication",
+    "pi": "",
+    "division": "",
+    "featured": false,
+    "note": "",
+    "image": "/images/papers/10-1038-s41467-026-79905-8.png",
+    "abstract": ""
+  },
+  {
     "id": "publication-10-1038-s41377-026-02383-6",
     "title": "Reading, decrypting, and actuating with light in soft-robotic materials",
     "authors": [
@@ -2470,6 +2592,36 @@
     "featured": false,
     "note": "",
     "image": "/images/papers/10-1186-s12859-026-06602-0.png",
+    "abstract": ""
+  },
+  {
+    "id": "publication-10-1002-advs-78860",
+    "title": "Selector‐Only Memory for All‐Digital Near‐Memory Computing",
+    "authors": [
+      "Lee",
+      "J.",
+      "Lee",
+      "M. K.",
+      "Seo",
+      "H. K.",
+      "Shin",
+      "C.",
+      "Im",
+      "S.",
+      "Ju",
+      "H.",
+      "Yang",
+      "M. K."
+    ],
+    "journal": "Advanced Science",
+    "year": 2026,
+    "doi": "10.1002/advs.78860",
+    "type": "publication",
+    "pi": "",
+    "division": "",
+    "featured": false,
+    "note": "",
+    "image": "/images/papers/10-1002-advs-78860.png",
     "abstract": ""
   },
   {
