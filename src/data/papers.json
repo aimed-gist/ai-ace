@@ -1191,6 +1191,26 @@
     "abstract": ""
   },
   {
+    "id": "publication-10-1021-acsnano-6c19224",
+    "title": "Hot-Air-Driven Postdeposition Crystallization of Colloidal Photonic Paints for Freeform Structural Coloration",
+    "authors": [
+      "Kim",
+      "S.",
+      "Kim",
+      "S."
+    ],
+    "journal": "ACS Nano",
+    "year": 2026,
+    "doi": "10.1021/acsnano.6c19224",
+    "type": "publication",
+    "pi": "",
+    "division": "",
+    "featured": false,
+    "note": "",
+    "image": "/images/papers/10-1021-acsnano-6c19224.png",
+    "abstract": ""
+  },
+  {
     "id": "publication-10-1002-advs-76717",
     "title": "Human Dental Pulp Stem Cell Secretome Restores Ischemic Stroke–Impaired Motor and Cognitive Functions by Reprogramming Redox and Inflammatory Signaling",
     "authors": [
@@ -3247,6 +3267,25 @@
     "abstract": ""
   },
   {
+    "id": "patent-10-2026-0235217",
+    "title": "상호 선택적 입자-기판 결정화를 이용한 다중색 광결정 패널 및 그 제조방법",
+    "authors": [
+      "김신현",
+      "정용석",
+      "양세희"
+    ],
+    "journal": "KR 10-2026-0235217 (출원)",
+    "year": 2026,
+    "doi": "10-2026-0235217",
+    "type": "patent",
+    "pi": "김신현",
+    "division": "",
+    "featured": false,
+    "note": "",
+    "image": "",
+    "abstract": ""
+  },
+  {
     "id": "patent-10-2026-0204620",
     "title": "생물군 특이적 정보를 이용한 단백질 무질서 영역의 진화적 특성 분석 방법 및 장치",
     "authors": [
@@ -3433,6 +3472,24 @@
     "doi": "2026-0204619",
     "type": "patent",
     "pi": "김만수",
+    "division": "",
+    "featured": false,
+    "note": "",
+    "image": "",
+    "abstract": ""
+  },
+  {
+    "id": "patent-10-2026-0223790",
+    "title": "열풍을 이용한 콜로이드 광결정의 결정화 방법 및 구조색 패턴 형성방법",
+    "authors": [
+      "김신현",
+      "김수현"
+    ],
+    "journal": "KR 10-2026-0223790 (출원)",
+    "year": 2026,
+    "doi": "10-2026-0223790",
+    "type": "patent",
+    "pi": "김신현",
     "division": "",
     "featured": false,
     "note": "",
